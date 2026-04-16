@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="IRCTC Test Suite">
+
+    <test name="IRCTC Home Page Test">
+        <classes>
+            <class name="com.irctc.tests.IRCTCHomeTest"/>
+        </classes>
+    </test>
+
+</suite>
